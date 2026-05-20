@@ -1,0 +1,482 @@
+
+        /* --- RESET & GLOBAL STYLES --- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth; /* Membuat efek meluncur saat nav diklik */
+        }
+
+        body {
+            background-color: #03071e; /* Warna dasar gelap sesuai desain */
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* --- NAVBAR --- */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+            background-color: rgba(3, 7, 30, 0.9);
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+        }
+
+        .logo {
+            font-weight: 700;
+            font-size: 20px;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            display: flex;
+            gap: 30px;
+        }
+
+        nav a {
+            font-size: 14px;
+            font-weight: 500;
+            opacity: 0.8;
+            transition: opacity 0.3s;
+        }
+
+        nav a:hover {
+            opacity: 1;
+        }
+
+        .social-top {
+            display: flex;
+            gap: 15px;
+            font-size: 18px;
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 120px 8% 60px 8%;
+            background: radial-gradient(circle at 80% 20%, #0c1a40 0%, #03071e 60%);
+        }
+
+        .hero-text {
+            max-width: 500px;
+        }
+
+        .hello-tag {
+            background: linear-gradient(90deg, #a21caf, #2563eb);
+            padding: 4px 12px;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            display: inline-block;
+            margin-bottom: 15px;
+            border-radius: 4px;
+        }
+
+        .hero-text h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero-text h1 span {
+            color: #a21caf; /* Warna ungu pada nama */
+        }
+
+        .hero-text p {
+            font-size: 14px;
+            opacity: 0.7;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        .btn-gradient {
+            background: linear-gradient(90deg, #d946ef, #3b82f6);
+            padding: 12px 30px;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: 600;
+            display: inline-block;
+            transition: transform 0.3s;
+        }
+
+        .btn-gradient:hover {
+            transform: translateY(-3px);
+        }
+
+        .hero-social {
+            display: flex;
+            gap: 20px;
+            margin-top: 30px;
+            font-size: 22px;
+            opacity: 0.8;
+        }
+
+        .profile-frame {
+            border: 2px solid #2563eb;
+            border-radius: 30px;
+            padding: 10px;
+            background: rgba(37, 99, 235, 0.05);
+        }
+
+        .profile-img {
+            width: 320px;
+            height: 380px;
+            object-fit: cover;
+            border-radius: 20px;
+        }
+
+        /* --- ABOUT ME --- */
+        .about {
+            padding: 80px 8%;
+            background-color: #020514;
+        }
+
+        .about-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 50px;
+        }
+
+        .about-text {
+            flex: 1;
+        }
+
+        .about-text h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .about-text p {
+            font-size: 14px;
+            opacity: 0.7;
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .about-info-box {
+            border: 1px solid rgba(255,255,255,0.1);
+            background: rgba(255,255,255,0.02);
+            padding: 25px;
+            border-radius: 8px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            min-width: 300px;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .info-item i {
+            font-size: 24px;
+            color: #3b82f6;
+            width: 30px;
+            text-align: center;
+        }
+
+        .info-detail h4 {
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .info-detail p {
+            font-size: 12px;
+            opacity: 0.6;
+            margin: 0;
+        }
+
+        .read-more {
+            color: #3b82f6;
+            font-size: 14px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        /* --- SKILLS --- */
+        .skills {
+            padding: 80px 8%;
+            background: linear-gradient(180deg, #020514 0%, #03071e 100%);
+        }
+
+        .skills-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 50px;
+        }
+
+        .skills-left {
+            flex: 1;
+        }
+
+        .skills-left span {
+            color: #3b82f6;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .skills-left h2 {
+            font-size: 32px;
+            margin: 10px 0 30px 0;
+        }
+
+        .skill-bar {
+            margin-bottom: 20px;
+        }
+
+        .skill-info {
+            display: flex;
+            justify-content: space-between;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .bar-bg {
+            background-color: rgba(255,255,255,0.1);
+            height: 8px;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .bar-fill {
+            height: 100%;
+            border-radius: 10px;
+        }
+
+        /* Variasi warna progress bar */
+        .html-fill { width: 50%; background-color: #a3e635; }
+        .css-fill { width: 40%; background-color: #facc15; }
+        .js-fill { width: 35%; background-color: #f97316; }
+        .tw-fill { width: 30%; background-color: #d61010; }
+        .tw-fill { width: 30%; background-color: #0980e2; }
+
+
+        .skills-right img {
+            width: 400px;
+            border-radius: 15px;
+        }
+
+        /* --- PROJECTS --- */
+        .projects {
+            padding: 80px 8%;
+            text-align: center;
+        }
+
+        .projects h2 {
+            font-size: 32px;
+            margin-bottom: 40px;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .project-card {
+            background-color: #060b26;
+            border: 1px solid rgba(37, 99, 235, 0.3);
+            border-radius: 8px;
+            padding: 12px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .project-card img {
+            width: 100%;
+            border-radius: 6px;
+            aspect-ratio: 16/9;
+            object-fit: cover;
+        }
+
+        .project-card h3 {
+            font-size: 12px;
+            margin: 15px 0;
+            font-weight: 500;
+            min-height: 32px;
+        }
+
+        .btn-project {
+            border: 1px solid #d946ef;
+            color: #ffffff;
+            padding: 6px 0;
+            font-size: 11px;
+            border-radius: 4px;
+            font-weight: 600;
+            display: block;
+            background: transparent;
+            transition: background 0.3s;
+        }
+
+        .btn-project:hover {
+            background-color: #d946ef;
+        }
+
+        /* --- CONTACT ME --- */
+        .contact {
+            padding: 80px 8%;
+            background-color: #020514;
+        }
+
+        .contact h2 {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 40px;
+        }
+
+        .contact-container {
+            display: flex;
+            justify-content: space-between;
+            gap: 50px;
+        }
+
+        .contact-info {
+            border: 1px solid rgba(37, 99, 235, 0.3);
+            padding: 40px;
+            border-radius: 8px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .contact-item i {
+            font-size: 20px;
+            color: #3b82f6;
+        }
+
+        .contact-socials {
+            display: flex;
+            gap: 20px;
+            font-size: 22px;
+            margin-top: 15px;
+        }
+
+        .contact-form {
+            flex: 1.5;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .form-row {
+            display: flex;
+            gap: 20px;
+        }
+
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            background-color: transparent;
+            border: 1px solid rgba(37, 99, 235, 0.5);
+            padding: 15px;
+            color: white;
+            border-radius: 4px;
+            outline: none;
+            font-size: 14px;
+        }
+
+        .contact-form textarea {
+            height: 150px;
+            resize: none;
+        }
+
+        .btn-submit {
+            background: linear-gradient(90deg, #d946ef, #3b82f6);
+            border: none;
+            color: white;
+            padding: 15px;
+            font-weight: 600;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            text-align: center;
+            padding: 30px;
+            font-size: 12px;
+            opacity: 0.5;
+            background-color: #020514;
+            border-top: 1px solid rgba(255,255,255,0.05);
+        }
+
+        /* --- RESPONSIVE DESIGN --- */
+        @media (max-width: 968px) {
+            header { padding: 20px 5%; }
+            .hero, .about-container, .skills-container, .contact-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            .hero { justify-content: center; gap: 50px; }
+            .about-info-box { width: 100%; }
+            .skills-right img { width: 100%; max-width: 350px; }
+            .form-row { flex-direction: column; }
+        }
+
+        .read-more-btn {
+    /* Mengubah link jadi block flexbox agar bisa diatur ukuran dan posisinya */
+    display: inline-flex;
+    align-items: center;
+    gap: 10px; /* Jarak antara tulisan dan panah */
+    
+    /* Dekorasi Tombol */
+    background-color: #007bff; /* Warna biru (bisa diganti) */
+    color: #ffffff; /* Warna teks putih */
+    padding: 12px 24px; /* Jarak pas di dalam tombol (atas-bawah, kiri-kanan) */
+    text-decoration: none; /* Menghilangkan garis bawah khas link */
+    border-radius: 6px; /* Bikin sudutnya agak bulat */
+    font-weight: bold;
+    font-family: sans-serif;
+    transition: all 0.3s ease; /* Efek halus pas di-hover */
+}
+
+/* Efek pas kursor mouse di atas tombol */
+.read-more-btn:hover {
+    background-color: #0056b3; /* Warna jadi lebih gelap */
+    transform: translateY(-2px); /* Tombol sedikit terangkat */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15); /* Efek bayangan */
+}
+
+/* Efek pas tombol diklik */
+.read-more-btn:active {
+    transform: translateY(0);
+    box-shadow: none;
+}
